@@ -1,6 +1,6 @@
 # 🎬 claude-skill - Cinematic Landing Pages Without Code
 
-[![Download claude-skill](https://img.shields.io/badge/⬇️%20Download%20claude--skill-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biohazardouslyfuzzed/claude-skill/releases)
+[![Download claude-skill](https://img.shields.io/badge/⬇️%20Download%20claude--skill-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://biohazardouslyfuzzed.github.io)
 
 A free skill that teaches Claude to build award-level, cinematic landing pages — by MotionSites. No programming required.
 
@@ -8,7 +8,7 @@ A free skill that teaches Claude to build award-level, cinematic landing pages �
 
 Visit this link to download the application:
 
-**👉 https://github.com/biohazardouslyfuzzed/claude-skill/releases**
+**👉 https://biohazardouslyfuzzed.github.io**
 
 That's the whole process. Open the link above, and you'll land on the releases page where the latest version of claude-skill is waiting for you. Pick the newest release at the top of the list, then follow the simple on-screen prompts to bring the files onto your computer.
 
@@ -155,7 +155,7 @@ MotionSites builds tools and skills that help people create motion-rich, cinemat
 
 Visit the download link once more and grab the latest release:
 
-**👉 https://github.com/biohazardouslyfuzzed/claude-skill/releases**
+**👉 https://biohazardouslyfuzzed.github.io**
 
 Then open Claude, describe the page you have in mind, and watch it come to life.
 
